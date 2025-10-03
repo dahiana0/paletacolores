@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paleta de Colores Grimorio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+            color: #555;
+        }
+        td.color-box {
+            width: 80px; /* Ancho fijo para el cuadro de color */
+            padding: 0;
+            border: none; /* Eliminar borde del cuadro de color */
+        }
+        .color-display {
+            width: 100%;
+            height: 40px;
+            border: 1px solid #ccc; /* Borde para el display de color */
+            box-sizing: border-box;
+            border-radius: 4px;
+        }
+        .mode-header {
+            background-color: #e0e0e0;
+            font-weight: bold;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Paleta de Colores - Proyecto Grimorio</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Modo</th>
+                <th>Color</th>
+                <th>Variable CSS</th>
+                <th>HEX</th>
+                <th>RGB</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="mode-header" rowspan="10">Modo Oscuro</td>
+                <td class="color-box"><div class="color-display" style="background-color: #0D0D0D;"></div></td>
+                <td>--color-principal-negro</td>
+                <td>#0D0D0D</td>
+                <td>13, 13, 13</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #730F06;"></div></td>
+                <td>--color-acento-rojo</td>
+                <td>#730F06</td>
+                <td>115, 15, 6</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #BF8A49;"></div></td>
+                <td>--color-acento-dorado</td>
+                <td>#BF8A49</td>
+                <td>191, 138, 73</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #262811;"></div></td>
+                <td>--color-borde-oscuro</td>
+                <td>#262811</td>
+                <td>38, 40, 17</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #FFFFFF; border-color: #000;"></div></td>
+                <td>--color-texto-claro</td>
+                <td>#FFFFFF</td>
+                <td>255, 255, 255</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #1a1a1a;"></div></td>
+                <td>--color-fondo-seccion</td>
+                <td>#1a1a1a</td>
+                <td>26, 26, 26</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #400601;"></div></td>
+                <td>--color-sombra</td>
+                <td>#400601</td>
+                <td>64, 6, 1</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: rgba(13, 13, 13, 0.95);"></div></td>
+                <td>--color-header-bg</td>
+                <td>rgba(13, 13, 13, 0.95)</td>
+                <td>13, 13, 13 (95% opacidad)</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #400601;"></div></td>
+                <td>--color-cta-vino</td>
+                <td>#400601</td>
+                <td>64, 6, 1</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #4D5923;"></div></td>
+                <td>--color-acento-verde</td>
+                <td>#4D5923</td>
+                <td>77, 89, 35</td>
+            </tr>
+
+            <tr>
+                <td class="mode-header" rowspan="10">Modo Claro</td>
+                <td class="color-box"><div class="color-display" style="background-color: #FFFFFF; border-color: #000;"></div></td>
+                <td>--color-principal-negro</td>
+                <td>#FFFFFF</td>
+                <td>255, 255, 255</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #C62828;"></div></td>
+                <td>--color-acento-rojo</td>
+                <td>#C62828</td>
+                <td>198, 40, 40</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #8D6E63;"></div></td>
+                <td>--color-acento-dorado</td>
+                <td>#8D6E63</td>
+                <td>141, 110, 99</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #E0E0E0;"></div></td>
+                <td>--color-borde-oscuro</td>
+                <td>#E0E0E0</td>
+                <td>224, 224, 224</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #333333;"></div></td>
+                <td>--color-texto-claro</td>
+                <td>#333333</td>
+                <td>51, 51, 51</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #F8F8F8;"></div></td>
+                <td>--color-fondo-seccion</td>
+                <td>#F8F8F8</td>
+                <td>248, 248, 248</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #BDBDBD;"></div></td>
+                <td>--color-sombra</td>
+                <td>#BDBDBD</td>
+                <td>189, 189, 189</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: rgba(255, 255, 255, 0.95);"></div></td>
+                <td>--color-header-bg</td>
+                <td>rgba(255, 255, 255, 0.95)</td>
+                <td>255, 255, 255 (95% opacidad)</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #AF4035;"></div></td>
+                <td>--color-cta-vino</td>
+                <td>#AF4035</td>
+                <td>175, 64, 53</td>
+            </tr>
+            <tr>
+                <td class="color-box"><div class="color-display" style="background-color: #6B7A50;"></div></td>
+                <td>--color-acento-verde</td>
+                <td>#6B7A50</td>
+                <td>107, 122, 80</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
